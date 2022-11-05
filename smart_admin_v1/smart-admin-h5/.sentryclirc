@@ -1,7 +1,0 @@
-[defaults]
-url = https://sentry.1024lab.net/
-org = 1024lab-sentry
-project = smart-admin-h5
-
-[auth]
-token = REDACTED_SECRET
