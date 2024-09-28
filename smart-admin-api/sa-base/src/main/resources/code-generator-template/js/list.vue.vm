@@ -42,7 +42,7 @@
 #end
 #end
             <a-form-item class="smart-query-form-item">
-                <a-button type="primary" @click="queryData">
+                <a-button type="primary" @click="onSearch">
                     <template #icon>
                         <SearchOutlined />
                     </template>
@@ -217,6 +217,12 @@
         Object.assign(queryForm, queryFormState);
         queryForm.pageSize = pageSize;
         queryData();
+    }
+
+    // 搜索
+    function onSearch(){
+      queryForm.pageNum = 1;
+      queryData();
     }
 
     // 查询数据
