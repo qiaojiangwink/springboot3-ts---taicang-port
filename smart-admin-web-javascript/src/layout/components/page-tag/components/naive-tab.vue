@@ -15,9 +15,9 @@
         <a-tabs style="width: 100%" :tab-position="mode" v-model:activeKey="selectedKey" size="small" @tabClick="selectTab">
           <a-tab-pane v-for="item in tagNav" :key="item.menuName">
             <template #tab>
-              <span class="smart-tag-content">
+              <span class="smart-page-tag-content">
                 <home-outlined style="font-size: 12px" v-if="item.menuName === HOME_PAGE_NAME" class="smart-page-tag-close" />
-                <component class="smart-tag-icon" v-else :is="$antIcons[item.menuIcon]" />
+                <component class="smart-page-tag-icon" v-else :is="$antIcons[item.menuIcon]" />
                 {{ item.menuTitle }}
                 <close-outlined @click.stop="closeTag(item, false)" v-if="item.menuName !== HOME_PAGE_NAME" class="smart-page-tag-close" />
               </span>
@@ -215,7 +215,7 @@ const borderRadius = 8 + 'px';
       
     }
   }
-  .smart-tag-content {
+  .smart-page-tag-content {
     display: inline-block;
     min-width: 100px;
     &::after {
@@ -229,7 +229,7 @@ const borderRadius = 8 + 'px';
       top: 10px;
       background: #666;
     }
-    .smart-tag-icon{
+    .smart-page-tag-icon{
         margin-right:5px;
     }
   }
@@ -263,7 +263,7 @@ const borderRadius = 8 + 'px';
       right: -4px;
       bottom: 0;
     }
-    .smart-tag-content {
+    .smart-page-tag-content {
       &::before {
         content: '';
         position: absolute;
@@ -313,7 +313,7 @@ const borderRadius = 8 + 'px';
         right: -4px;
         bottom: 0;
       }
-      .smart-tag-content {
+      .smart-page-tag-content {
         color:rgba(0,0,0,.88);
         &::before {
           content: '';
